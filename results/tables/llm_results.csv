@@ -1,0 +1,4 @@
+Подход,Banks,Telecom,Linis,Avg
+TF-IDF + LogReg,0.3953,0.3921,0.3345,0.374
+rubert-tiny2,0.382,0.431,0.373,0.395
+LLM gigachat / A_zeroshot,0.8117,0.8532,0.4686,0.7112

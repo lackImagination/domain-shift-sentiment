@@ -1,0 +1,34 @@
+# Данные
+data/raw/
+data/processed/
+data/augmented/augmented_llama3.3.csv
+
+# Веса моделей (большие бинарники)
+results/models/
+
+# Чекпоинты LLM экспериментов
+results/checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# IDE
+.vscode/
+.idea/

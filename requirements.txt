@@ -1,0 +1,24 @@
+# Данные и предобработка
+datasets==2.19.0
+pandas>=1.5.0
+numpy>=1.24.0
+razdel>=0.5.0
+pymorphy3>=1.0.0
+
+# Классические модели
+scikit-learn>=1.3.0
+
+# BERT
+torch>=2.0.0
+transformers>=4.35.0
+
+# LLM API
+gigachat>=0.1.35
+groq>=0.4.0
+
+# Визуализация
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Утилиты
+tqdm>=4.65.0
